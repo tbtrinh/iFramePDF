@@ -86,15 +86,17 @@ function isImagesRoute(url) {
 class AppLinkService extends PDFLinkService {
   addLinkAttributes(link, url, newWindow = false) {
     super.addLinkAttributes(link, url, newWindow);
-    if (!isImagesRoute(url)) return;
-
-    link.target = "";
-    link.addEventListener("click", (event) => {
-      event.preventDefault();
-      event.stopPropagation();
-      rememberPdfPosition(this.page);
-      showImagesInModal();
-    });
+    // reroute the check links to show the images in modal instead of navigating to the url
+    if (isImagesRoute(url)) {
+      link.target = "";
+      link.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        rememberPdfPosition(this.page);
+        showImagesInModal();
+      });
+      return;
+    }
   }
 }
 
