@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Lake overlook">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ec5e8"/>
+      <stop offset="100%" stop-color="#e6f1f8"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4f8fb8"/>
+      <stop offset="100%" stop-color="#2f6f94"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#sky)"/>
+  <circle cx="520" cy="90" r="42" fill="#f4d27a"/>
+  <path d="M0 260 L140 180 L260 250 L400 160 L640 240 L640 320 L0 320 Z" fill="#6d7f6a"/>
+  <rect y="300" width="640" height="180" fill="url(#water)"/>
+  <path d="M0 340 C80 320 160 360 240 340 C320 320 400 360 480 335 C560 310 600 340 640 325 L640 480 L0 480 Z" fill="#3b7ea3" opacity="0.55"/>
+</svg>

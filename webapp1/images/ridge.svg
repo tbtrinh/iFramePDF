@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Mountain ridge">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9d6e8"/>
+      <stop offset="100%" stop-color="#eef2f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#sky)"/>
+  <path d="M0 360 L160 180 L260 280 L380 120 L640 360 Z" fill="#7d8796"/>
+  <path d="M0 400 L120 250 L220 330 L340 200 L500 340 L640 280 L640 480 L0 480 Z" fill="#5c6574"/>
+  <path d="M340 200 L380 120 L420 200 L390 190 L370 210 Z" fill="#f2f5f8"/>
+  <rect y="400" width="640" height="80" fill="#6f8a6d"/>
+</svg>

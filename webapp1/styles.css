@@ -1,0 +1,241 @@
+:root {
+  --bg: #f4f6f8;
+  --ink: #1c2430;
+  --muted: #5b6775;
+  --line: #d5dde6;
+  --panel: #ffffff;
+  --accent: #0b6e4f;
+  --accent-ink: #ffffff;
+  --shadow: 0 18px 50px rgba(20, 30, 45, 0.28);
+  --font: "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--font);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, #e7f3ee 0%, transparent 42%),
+    linear-gradient(180deg, #eef2f6 0%, var(--bg) 100%);
+}
+
+#app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.topbar p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+.hero {
+  margin-top: 2rem;
+  padding: 1.75rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.hero h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.35rem;
+}
+
+.hero p {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  line-height: 1.55;
+  max-width: 40rem;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 0.7rem 1.1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.btn.primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn.ghost {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.btn.ghost:hover {
+  background: #f0f4f8;
+}
+
+.modal[hidden] {
+  display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(16, 22, 30, 0.55);
+}
+
+.modal-panel {
+  position: relative;
+  z-index: 1;
+  width: min(960px, 100%);
+  height: min(860px, 92vh);
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--line);
+  background: #fafbfc;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.icon-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--muted);
+  padding: 0.15rem 0.4rem;
+}
+
+.icon-btn:hover {
+  color: var(--ink);
+}
+
+.modal-body {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: #e9eef3;
+}
+
+/* PDF.js viewer scroll container (required by PDFViewer) */
+.pdf-viewer-container {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  background: #e9eef3;
+}
+
+.pdfViewer .page {
+  margin: 12px auto;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Light cue for clickable PDF links rendered by PDF.js */
+.pdfViewer .annotationLayer section a {
+  background: rgba(11, 110, 79, 0.08);
+  border: 1px dashed rgba(11, 110, 79, 0.45);
+  box-sizing: border-box;
+}
+
+.pdfViewer .annotationLayer section a:hover {
+  background: rgba(11, 110, 79, 0.18);
+}
+
+.images-view {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  padding: 1.5rem;
+  background: var(--panel);
+}
+
+.images-view h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.images-view .lead {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.image-grid figure {
+  margin: 0;
+  background: #f7f9fb;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.image-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.image-grid figcaption {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.hint {
+  margin: 0.75rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}

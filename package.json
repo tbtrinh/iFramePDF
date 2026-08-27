@@ -1,0 +1,16 @@
+{
+  "name": "iframe-pdf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IFrame shell + webapp with PDF.js modal and in-PDF route links",
+  "scripts": {
+    "generate-pdf": "node scripts/generate-pdf.mjs",
+    "start": "node scripts/generate-pdf.mjs && node server.js",
+    "serve": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38"
+  }
+}

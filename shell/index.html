@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IFrame Shell</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: #1a1d23;
+        color: #e8eaed;
+      }
+      .chrome {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.6rem 1rem;
+        background: #111318;
+        border-bottom: 1px solid #2a2f3a;
+        font-size: 0.85rem;
+      }
+      .chrome strong {
+        color: #9ecbff;
+        font-weight: 600;
+      }
+      .chrome span {
+        opacity: 0.7;
+      }
+      iframe {
+        display: block;
+        width: 100%;
+        height: calc(100% - 42px);
+        border: 0;
+        background: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="chrome">
+      <strong>Parent shell</strong>
+      <span>Webapp 1 loads in the iframe below</span>
+    </div>
+    <iframe src="/webapp1/" title="Webapp 1"></iframe>
+  </body>
+</html>
